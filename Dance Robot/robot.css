@@ -1,0 +1,111 @@
+nav{
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 24px;
+}
+
+button{
+    background-color:chocolate;
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+    font-size: 25px;
+    margin: 40px;;
+    cursor: pointer;
+    margin-top: 90px;
+
+}
+
+button:hover {
+    background-color:bisque;
+}   
+
+.head-part{
+    height: 120px;
+    width:100px;
+    background-color:darksalmon;
+    margin:auto;
+    border-radius: 10px;
+    position: relative;
+    margin-bottom: 5px;
+
+}
+.eye{
+    height:20px;
+    width:30px;
+    background-color: black;
+    border-radius: 30px;
+    position: absolute;
+}
+
+.left-eye{
+    top: 35px;
+    left:20px;
+}
+
+.right-eye{
+    top:35px;
+    right:20px;
+}
+
+.container{
+    width: 120px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.body-part{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.body{
+    background-color:coral;
+    width:150px;
+    height:250px;
+}
+
+.hand{
+    background-color:cadetblue;
+    width: 60px;
+    height:200px;
+
+}
+
+.right{
+    background-color:lightseagreen;
+}
+
+h1{
+    text-align: center;
+    color:blueviolet;
+}
+
+.robot-container{
+    justify-content: center;
+    align-items:flex-start;
+
+}
+
+@keyframes dance {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(0deg); }
+    75% { transform: rotate(-15deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.dance .hand{
+    animation: dance 1s infinite;
+    transform-origin: top;
+}
+
+#robot{
+    display:flex;
+    align-items: center;
+    flex-direction:column ;
+}
